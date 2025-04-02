@@ -3,18 +3,13 @@ Here are the APIs that I have created (some of it is still empty, which means yo
 models (these are what I'm gonna return to front-end, because you use GUI so the return value is an Object not a JSON)
 
 Employee {
-    int empid
-    String Fname
-    String Lname
-    String job_title
-    Date pay_date
-    double earnings
-    double fed_tax
-    double fed_med
-    double fed_SS
-    double state_tax
-    double retire_401K
-    double health_care
+    private int empid;
+    private String Fname;
+    private String Lname;
+    private String job_title;
+    private String email;
+    private double salary;
+    private String ssn;
 
     int getEmpid() { return empid }
     String getFname() { return Fname }
@@ -37,15 +32,18 @@ TO VIEW EMPLOYEE INFO:
 
 EmployeeInfo.viewEmployeeInfoById(int empid)
 return Employee{}
+EmployeeInfo.viewEmployeeInfoByName(String Name, String Name)
+return Employee{}
+EmployeeInfo.viewEmployeeInfoBySsn(String ssn)
+return Employee{}
 
-(will add more view by name, ssn...)
 
 TO UPDATE SALARY BY RANGE:
 
 UpdateRangeSalary.updateRangeSalary(int min, int max, int increment)
 
 TO UPDATE EMPLOYEE INFO:
-(to be provided)
+UpdateEmployeeInfo.updateInfo(Employee employee)
 
 TO VIEW REPORT:
 (to be provided)
