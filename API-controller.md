@@ -59,7 +59,7 @@ Report.getEmployeePayReport(int empId)                        =======>  return A
 
 Report.getTotalPayByJobtitle(int jobtitle_id)                 =======>  return a float number
 
-Report.getEmployeeReportByDivision(int division_id)           =======>  return a float number
+Report.getTotalPayByDivision(int division_id)           =======>  return a float number
 
 (please prompt admin to input jobtitle_id or division_id NOT THE NAME), you can refer to the database to know the id
 
