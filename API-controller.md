@@ -45,8 +45,7 @@ API Controller(these are the methods you guys can use):
 
 TO LOGIN:
 
-UserLogin.login(String username, String password)
-return User{}
+UserLogin.login(String username, String password)             =======> return User{}
 
 TO VIEW EMPLOYEE INFO:
 
