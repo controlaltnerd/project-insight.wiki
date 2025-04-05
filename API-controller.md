@@ -37,9 +37,13 @@ EmployeePayInfo{
 }
 User {
    int empid
+
    int role; (0 for admin, 1 for employee)
+
    int getEmpid() {return empid}
+
    public int getRole() {return role}
+}
 
 API Controller(these are the methods you guys can use):
 
@@ -50,8 +54,12 @@ UserLogin.login(String username, String password)             =======> return Us
 TO VIEW EMPLOYEE INFO:
 
 EmployeeInfo.viewEmployeeInfoById(int empid)                  =======> return Employee{}
+
 EmployeeInfo.viewEmployeeInfoByName(String Name, String Name) =======> return Employee{}
+
 EmployeeInfo.viewEmployeeInfoBySsn(String ssn)                =======> return Employee{}
+
+EmployeeInfo.viewAllEmployee()                                =======> return A LIST OF Employee{}
 
 TO VIEW EMPLOYEE PAY INFO (FOR REPORT)
 
@@ -63,10 +71,13 @@ Report.getTotalPayByDivision(int division_id)           =======>  return a float
 
 (please prompt admin to input jobtitle_id or division_id NOT THE NAME), you can refer to the database to know the id
 
-
 TO UPDATE SALARY BY RANGE:
 
 UpdateRangeSalary.updateRangeSalary(int min, int max, int increment)     =======> return an integer of how many people got updated
 
 TO UPDATE Employee INFORMATION:
-(To be provided)
+
+UpdateEmployeeInfo.updateInfo(Employee employee)            =======> return an integer of how many row got updated
+(If any of the field of employee that you send to backend code has the NULL value(empty), that field in database will be updated as NULL
+
+
