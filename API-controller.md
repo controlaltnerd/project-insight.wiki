@@ -1,4 +1,4 @@
-PLEASE GO TO project-insight/db/CSV_file_to_Import_Database to get the .CSV files to build you database in your local machine
+PLEASE GO TO project-insight/db/UPDATED_Database_April to get the .CSV files to build you database in your local machine
 
 Here are the APIs that I have created (some of it is still empty, which means you will not receive any result(NULL)). If you guys need any more methods or suggestions, leave comments.
 
@@ -80,4 +80,6 @@ TO UPDATE Employee INFORMATION:
 UpdateEmployeeInfo.updateInfo(Employee employee)            =======> return an integer of how many row got updated
 (If any of the field of employee that you send to backend code has the NULL value(empty), that field in database will be updated as NULL
 
+TO ADD NEW Employee: 
 
+AddEmployee.addNewEmployee(Employee employee)      =======> return integer 1 if success. 
